@@ -1,11 +1,4 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.eifer.kit.edu/wp-content/uploads/2020/07/eifer_logo_original_mit_text_72dpi-500px.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://www.eifer.kit.edu/wp-content/uploads/2020/07/eifer_logo_original_mit_text_72dpi-500px.png">
-  <img alt="EIFER Logo" src="https://www.eifer.kit.edu/wp-content/uploads/2020/07/eifer_logo_original_mit_text_72dpi-500px.png" width="400">
-</picture>
-
 ### European Institute for Energy Research
 
 **A joint research institute of EDF and KIT**
