@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: EIFER Website
+    url: https://www.eifer.kit.edu
+    about: Visit our official website for more information
+  - name: General Contact
+    url: mailto:contact@eifer.org
+    about: Email us for general inquiries
