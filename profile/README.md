@@ -57,7 +57,7 @@ Environmental impact assessment and climate-neutral solutions.
 | **Address** | Emmy-Noether-Straße 11, 76131 Karlsruhe, Germany |
 | **Phone** | +49 (0)721 6105-1330 |
 | **Email** | [contact@eifer.org](mailto:contact@eifer.org) |
-| **Web** | [www.eifer.kit.edu](https://www.eifer.kit.edu) |
+| **Web** | [www.eifer.org](https://www.eifer.org) |
 
 ---
 
